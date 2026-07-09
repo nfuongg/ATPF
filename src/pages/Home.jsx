@@ -877,13 +877,13 @@ export default function Portfolio() {
                 Thông tin liên hệ
               </p>
               <a
-                href="mailto:pn0667300@gmail.com"
+                href="mailto:anhthu20032007@gmail.com"
                 className="text-[clamp(16px,1.8vw,32px)] font-normal hover:text-secondary transition-colors break-all"
               >
-                pn0667300@gmail.com
+                anhthu20032007@gmail.com
               </a>
               <p className="text-[clamp(14px,1.5vw,24px)] font-normal text-[#F4D9E3]/80">
-                0337112455
+                0917966498
               </p>
             </div>
 

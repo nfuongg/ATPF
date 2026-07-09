@@ -1,7 +1,7 @@
 
-/* Google Fonts imports - keep only Playpen Sans for the project */
+/* Google Fonts imports - use JetBrains Mono for the project */
 
-@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -178,7 +178,7 @@
     padding: 0;
     @apply bg-background text-foreground;
     
-    font-family: 'Playpen Sans', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     
   }
   img, video, svg {
@@ -189,7 +189,7 @@
 
 @layer utilities {
   .font-hud {
-    font-family: 'Playpen Sans', sans-serif;
+    font-family: 'JetBrains Mono', monospace;
     letter-spacing: 0.02em;
   }
 }

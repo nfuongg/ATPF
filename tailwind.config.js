@@ -230,10 +230,10 @@ module.exports = {
   		
   		
 		fontFamily: {
-			'heading': ['Playpen Sans', 'sans-serif'],
-			'figma-montserrat': ['Playpen Sans', 'sans-serif'],
-			'figma-inter': ['Playpen Sans', 'sans-serif'],
-			'figma-poppins': ['Playpen Sans', 'sans-serif'],
+			'heading': ['JetBrains Mono', 'monospace'],
+			'figma-montserrat': ['JetBrains Mono', 'monospace'],
+			'figma-inter': ['JetBrains Mono', 'monospace'],
+			'figma-poppins': ['JetBrains Mono', 'monospace'],
 		},
   		
   		
